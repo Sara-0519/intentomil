@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "793592539523",
+    "project_id": "perfiles-fe926",
+    "storage_bucket": "perfiles-fe926.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:793592539523:android:0ed418e8ec4f66b1ef2eb6",
+        "android_client_info": {
+          "package_name": "com.tdea.perfiles"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAV8J5reZCPoN6KVjvW2ZUeWtIA6M7LSW4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
